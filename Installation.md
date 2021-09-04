@@ -1,4 +1,4 @@
-### Dependencies:
+### Dependencies
 
 Arch based:
 > Use pacman
@@ -11,12 +11,12 @@ Debian based:
  `sudo apt install polybar noevim tmux feh alacritty xfce4-screenshooter fzf bat`
 
 
-### BSPWM & SXHKD:
+### BSPWM & SXHKD
 > Copy Bspwm & Sxhkd folders to your config home (most of the time ~/.config) 
-### Polybar:
+### Polybar
 > Navigate to the owner's repo at the install section 
 [https://github.com/adi1090x/polybar-themes#installation](https://github.com/adi1090x/polybar-themes#installation)
-### Nvim:
+### Nvim
 Firstly,
 > Copy Nvim folder to your config home (most of the time ~/.config) 
 
