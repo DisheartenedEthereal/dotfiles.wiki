@@ -2,13 +2,13 @@
 
 Arch based:
 > Use pacman
- `sudo pacman -S noevim tmux feh alacritty xfce4-screenshooter fzf bat`
+ `sudo pacman -S noevim tmux feh alacritty xfce4-screenshooter fzf bat nodejs`
  > Use fav aur helper
  `yay -S polybar` 
 
 Debian based:
 > Use apt
- `sudo apt install polybar noevim tmux feh alacritty xfce4-screenshooter fzf bat`
+ `sudo apt install nodejs polybar noevim tmux feh alacritty xfce4-screenshooter fzf bat`
 
 
 ### BSPWM & SXHKD
