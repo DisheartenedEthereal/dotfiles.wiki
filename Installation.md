@@ -3,7 +3,7 @@
 Arch based:
 > Use pacman
  `sudo pacman -S noevim tmux feh alacritty xfce4-screenshooter fzf bat nodejs`
- > Use fav aur helper
+> Use fav aur helper
  `yay -S polybar` 
 
 Debian based:
